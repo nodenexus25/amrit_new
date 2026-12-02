@@ -117,10 +117,10 @@ const CONTACT_CARDS = [
     label: 'Email',
     content: (
       <a
-        href="mailto:info@amrutsugar.in"
+        href="mailto:contact@sanjivaniedge.com"
         className="text-base text-ink hover:text-teal-deep transition-colors break-all focus-visible:outline-none"
       >
-        info@amrutsugar.in
+        contact@sanjivaniedge.com
       </a>
     ),
   },

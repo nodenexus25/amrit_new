@@ -174,10 +174,10 @@ export function Footer() {
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 flex-shrink-0 text-gold" aria-hidden="true" />
                 <a
-                  href="mailto:info@amrutsugar.in"
+                  href="mailto:contact@sanjivaniedge.com"
                   className="hover:text-cream transition-colors focus-visible:outline-none break-all"
                 >
-                  info@amrutsugar.in
+                  contact@sanjivaniedge.com
                 </a>
               </li>
               <li className="flex items-center gap-3">

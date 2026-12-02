@@ -46,17 +46,17 @@ const TABS: { id: CategoryFilter; label: string; accent: string; icon: typeof Le
 ];
 
 const TITLE: Record<Exclude<CategoryFilter, 'all'>, string> = {
-  sugar: 'Sugar Range',
-  jaggery: 'Jaggery & Brown Sugar Range',
-  pulses: 'Amrut Farms — Pulses & Dals Range',
-  ghee: 'Desi Cow Ghee Range',
+  sugar: 'Sugar Range — Crystal · Gold · Super Fine',
+  jaggery: 'Jaggery · Gud Cubes · Brown Sugar Range',
+  pulses: 'Amrut Farms — Pulses 500gm Range',
+  ghee: 'Desi Cow Ghee — 500gm · 1kg Range',
 };
 
 const DESC: Record<Exclude<CategoryFilter, 'all'>, string> = {
-  sugar: 'Explore Amrut Sugar\'s double-refined, gold, and caster sugar range.',
-  jaggery: 'Pure jaggery blocks, jaggery cubes, jaggery powder, and soft brown sugar from Amrut.',
-  pulses: 'Amrut Farms — toor dal, chana dal, moong dal, urad dal. Clean, pure, select-source.',
-  ghee: 'Amrut desi cow ghee — traditionally churned, pure, and golden.',
+  sugar: 'Amrut Crystal Sugar (1/2/5kg), Gold Sulphurless Sugar (1–5kg), and Super Fine Caster Sugar (1–5kg).',
+  jaggery: 'Amrut Gud Lumps (500gm, 900gm), Gud Cubes 500gm, and soft Brown Sugar 1kg — traditional, pure, chemical-free.',
+  pulses: 'Amrut Farms — Chana Dal, Toor Dal, Moong Dal (all with 500gm packs). Clean, pure, select-sourced dals.',
+  ghee: 'Amrut Desi Cow Ghee in 500gm and 1kg packs — traditionally churned, pure, and golden.',
 };
 
 const PROCESS_STRIP = [
@@ -108,7 +108,7 @@ export default function Products() {
 
   const pageDesc =
     active === 'all'
-      ? 'Explore the complete Amrut product range — Khaas Wali Mithaas! White and gold sugar, caster sugar, jaggery, brown sugar, Amrut Farms pulses, and pure desi cow ghee.'
+      ? 'Explore the complete Amrut product basket — Khaas Wali Mithaas! Crystal Sugar, Gold Sulphurless, Super Fine, Brown Sugar, Gud Lumps (500/900gm), Gud Cubes, Amrut Farms Pulses (500gm), and Desi Cow Ghee (500gm/1kg).'
       : DESC[active as Exclude<CategoryFilter, 'all'>];
 
   const handleTab = (id: CategoryFilter) => {
