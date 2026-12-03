@@ -128,17 +128,23 @@ export default function Products() {
       </Helmet>
 
       {/* ==== HERO — FULL-SCREEN IMAGE ONLY (Home-style) ==== */}
+      {/* Follows the image's own ratio (1721×914) so nothing is cropped on small
+          screens; capped at the viewport height on tall desktop windows. */}
       <section
         aria-label="Amrut Products hero"
-        className="relative w-full overflow-hidden bg-gradient-to-br from-cream via-cream to-gold-light/20"
-        style={{ minHeight: 'max(100svh, 620px)' }}
+        className="relative w-full overflow-hidden bg-cream aspect-[1721/914] max-h-[100svh]"
       >
         <img
-          src="/a.png"
+          src="/a.webp"
+          srcSet="/a-640.webp 640w, /a-1024.webp 1024w, /a.webp 1600w"
+          sizes="100vw"
+          width={1600}
+          height={850}
           alt="Amrut — Khaas Wali Mithaas!"
-          className="w-full h-full object-contain p-4 sm:p-8 lg:p-12"
+          className="absolute inset-0 w-full h-full object-cover object-center"
           loading="eager"
           fetchPriority="high"
+          decoding="async"
         />
       </section>
 
@@ -307,7 +313,7 @@ export default function Products() {
           <div className="lg:col-span-7 reveal-hidden-left">
             <div className="relative h-full overflow-hidden ring-1 ring-ink/10 shine-wrap group bg-gradient-to-br from-teal-deep via-teal-deep to-ink" style={{ borderRadius: '24px' }}>
               <div className="absolute inset-0 opacity-[0.08] mix-blend-overlay pointer-events-none" aria-hidden="true" style={{
-                backgroundImage: `url(/bg.png)`,
+                backgroundImage: `url(/bg.webp)`,
                 backgroundSize: '460px 460px',
                 backgroundRepeat: 'repeat',
               }} />
@@ -362,7 +368,7 @@ export default function Products() {
                 <div className="order-1 sm:order-2 relative">
                   <div className="relative aspect-square overflow-hidden ring-1 ring-cream/15 bg-gradient-to-br from-cream/10 to-cream/[0.02] backdrop-blur-sm shine-wrap animate-float-medium" style={{ borderRadius: '22px' }}>
                     <img
-                      src={spotlight?.image ?? '/a.png'}
+                      src={spotlight?.image ?? '/a.webp'}
                       alt={spotlight?.name ?? 'Spotlight product'}
                       className="w-full h-full object-contain p-5 transition-transform duration-[1200ms] ease-cinematic group-hover:scale-[1.08]"
                       loading="lazy"
@@ -500,7 +506,7 @@ export default function Products() {
       >
         <div className="relative overflow-hidden bg-gradient-to-br from-ink via-teal-deep to-emerald-800 ring-1 ring-teal-deep/20 shine-wrap" style={{ borderRadius: '28px' }}>
           <div className="absolute inset-0 opacity-[0.07] mix-blend-overlay" aria-hidden="true" style={{
-            backgroundImage: `url(/bg.png)`,
+            backgroundImage: `url(/bg.webp)`,
             backgroundSize: '480px 480px',
             backgroundRepeat: 'repeat',
           }} />
@@ -561,7 +567,9 @@ export default function Products() {
                 <div className="absolute -inset-4 bg-gradient-to-br from-gold/25 via-teal-light/20 to-jaggery/20 blur-3xl opacity-80 animate-pulse-soft" aria-hidden="true" />
                 <div className="relative aspect-[4/5] overflow-hidden ring-1 ring-cream/18 shine-wrap animate-float-medium" style={{ borderRadius: '28px' }}>
                   <img
-                    src="/a.png"
+                    src="/a.webp"
+                    srcSet="/a-640.webp 640w, /a-1024.webp 1024w, /a.webp 1600w"
+                    sizes="(min-width: 768px) 384px, 90vw"
                     alt="Amrut Sugar — Khaas Wali Mithaas!"
                     className="w-full h-full object-cover transition-transform duration-[1200ms] ease-cinematic hover:scale-[1.04]"
                     loading="lazy"

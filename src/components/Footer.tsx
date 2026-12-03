@@ -48,7 +48,7 @@ export function Footer() {
               >
                 <div className={`inline-flex items-center justify-center p-2 bg-cream/[0.06] ring-1 ring-cream/10`} style={{ borderRadius: '16px' }}>
                   <img
-                    src="/amrut sugar.png"
+                    src="/amrut sugar.webp"
                     alt="Amrut Sugar"
                     className={`${BRAND_LOGO_HEIGHT} w-auto object-contain transition-transform duration-600 ease-cinematic group-hover:scale-[1.03]`}
                   />
@@ -76,21 +76,21 @@ export function Footer() {
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <div className="inline-flex items-center justify-center p-2 bg-cream/5 ring-1 ring-cream/10" style={{ borderRadius: '14px' }}>
                 <img
-                  src="/Sanjivani kARKHANA LOGO 2 (1).png"
+                  src="/Sanjivani kARKHANA LOGO 2 (1).webp"
                   alt="Sahakar Maharishi Shankarrao Kohle Sahakari Sakhar Karkhana"
                   className={`${BRAND_LOGO_HEIGHT} w-auto object-contain`}
                 />
               </div>
               <div className="inline-flex items-center justify-center p-2 bg-cream/5 ring-1 ring-cream/10" style={{ borderRadius: '14px' }}>
                 <img
-                  src="/Sanjivani Group 2(1).png"
+                  src="/Sanjivani Group 2(1).webp"
                   alt="Sanjivani Group"
                   className={`${BRAND_LOGO_HEIGHT} w-auto object-contain`}
                 />
               </div>
               <div className="inline-flex items-center justify-center p-2 bg-cream/5 ring-1 ring-cream/10" style={{ borderRadius: '14px' }}>
                 <img
-                  src="/amrut farms logo.png"
+                  src="/amrut farms logo.webp"
                   alt="Amrut Farms — Pulses & Grains"
                   className={`${BRAND_LOGO_HEIGHT} w-auto object-contain`}
                 />
@@ -225,7 +225,7 @@ export function Footer() {
           className="absolute inset-0 opacity-[0.06] mix-blend-overlay pointer-events-none"
           aria-hidden="true"
           style={{
-            backgroundImage: `url(/bg1.jpg)`,
+            backgroundImage: `url(/bg1.webp)`,
             backgroundSize: '420px 420px',
             backgroundRepeat: 'repeat',
           }}

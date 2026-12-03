@@ -116,7 +116,7 @@ export default function About() {
           className="absolute inset-0 -z-10 opacity-[0.07] mix-blend-multiply"
           aria-hidden="true"
           style={{
-            backgroundImage: `url(/bg.png)`,
+            backgroundImage: `url(/bg.webp)`,
             backgroundSize: '520px 520px',
             backgroundRepeat: 'repeat',
           }}
@@ -148,7 +148,7 @@ export default function About() {
             <div className="lg:col-span-4 flex items-end justify-center reveal-hidden-right">
               <div className="relative inline-flex items-center justify-center p-6 bg-white/80 ring-1 ring-ink/5 animate-float-medium shine-wrap" style={{ borderRadius: '22px' }}>
                 <img
-                  src="/Sanjivani kARKHANA LOGO 2 (1).png"
+                  src="/Sanjivani kARKHANA LOGO 2 (1).webp"
                   alt="Sahakar Maharishi Shankarrao Kohle Sahakari Sakhar Karkhana Logo"
                   className="h-28 sm:h-36 w-auto object-contain transition-transform duration-700 ease-cinematic hover:scale-[1.04]"
                 />
@@ -207,7 +207,7 @@ export default function About() {
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 max-w-4xl">
               <div className="aspect-[4/3] overflow-hidden bg-teal-light ring-1 ring-ink/5 p-3 shine-wrap group transition-all duration-600 ease-cinematic hover:-translate-y-1" style={{ borderRadius: '18px' }}>
                 <img
-                  src="/amrut logo.png"
+                  src="/amrut logo.webp"
                   alt="Amrut brand mark"
                   className="w-full h-full object-contain transition-transform duration-700 ease-cinematic group-hover:scale-[1.05]"
                   loading="lazy"
@@ -215,7 +215,7 @@ export default function About() {
               </div>
               <div className="aspect-[4/3] overflow-hidden bg-white ring-1 ring-ink/5 p-3 shine-wrap group transition-all duration-600 ease-cinematic hover:-translate-y-1" style={{ borderRadius: '18px' }}>
                 <img
-                  src="/amrut farms logo.png"
+                  src="/amrut farms logo.webp"
                   alt="Amrut Farms logo — Pulses & Grains"
                   className="w-full h-full object-contain transition-transform duration-700 ease-cinematic group-hover:scale-[1.05]"
                   loading="lazy"
@@ -223,7 +223,7 @@ export default function About() {
               </div>
               <div className="aspect-[4/3] overflow-hidden bg-cream ring-1 ring-ink/5 col-span-2 sm:col-span-1 p-3 shine-wrap group transition-all duration-600 ease-cinematic hover:-translate-y-1" style={{ borderRadius: '18px' }}>
                 <img
-                  src="/Amrut gud.png"
+                  src="/Amrut gud.webp"
                   alt="Amrut Gud logo — Chemical Free, 100% Natural"
                   className="w-full h-full object-contain transition-transform duration-700 ease-cinematic group-hover:scale-[1.05]"
                   loading="lazy"
@@ -242,7 +242,7 @@ export default function About() {
           className="absolute inset-0 -z-10 opacity-[0.05] mix-blend-multiply"
           aria-hidden="true"
           style={{
-            backgroundImage: `url(/bg.png)`,
+            backgroundImage: `url(/bg.webp)`,
             backgroundSize: '520px 520px',
             backgroundRepeat: 'repeat',
           }}
@@ -257,7 +257,7 @@ export default function About() {
                 <div className="relative mx-auto w-full max-w-[360px]">
                   <div className="overflow-hidden ring-1 ring-gold/30" style={{ borderRadius: '18px' }}>
                     <img
-                      src="/sir.png"
+                      src="/sir.webp"
                       alt="Late Hon. Shri Shankarraoji G. Kolhe — Sahakar Maharishi, Founder Chairman"
                       className="w-full h-full object-cover transition-transform duration-700 ease-cinematic hover:scale-[1.04]"
                       loading="lazy"
@@ -311,8 +311,8 @@ export default function About() {
               </div>
 
               <div className="grid grid-cols-3 gap-3 pt-2">
-                <div className="flex flex-col gap-1.5 p-4 bg-white ring-1 ring-ink/5 shine-wrap hover:-translate-y-1 transition-all duration-500 ease-cinematic" style={{ borderRadius: '16px' }}>
-                  <p className="text-2xl font-bold text-teal-deep">1975</p>
+                <div className="flex flex-col gap-1.5 p-3 sm:p-4 min-w-0 bg-white ring-1 ring-ink/5 shine-wrap hover:-translate-y-1 transition-all duration-500 ease-cinematic" style={{ borderRadius: '16px' }}>
+                  <p className="text-xl sm:text-2xl font-bold text-teal-deep">1975</p>
                   <p className="text-xs text-ink/60 leading-snug">Since — Sanjivani legacy</p>
                 </div>
                 <div className="flex flex-col gap-1.5 p-4 bg-white ring-1 ring-ink/5 shine-wrap hover:-translate-y-1 transition-all duration-500 ease-cinematic" style={{ borderRadius: '16px' }}>
@@ -408,7 +408,7 @@ export default function About() {
           className="absolute inset-0 -z-10 opacity-[0.05] mix-blend-multiply"
           aria-hidden="true"
           style={{
-            backgroundImage: `url(/bg1.jpg)`,
+            backgroundImage: `url(/bg1.webp)`,
             backgroundSize: '440px 440px',
             backgroundRepeat: 'repeat',
           }}
@@ -450,7 +450,7 @@ export default function About() {
 
               <div className="aspect-[4/3] overflow-hidden bg-red-50 ring-1 ring-red-100 shine-wrap" style={{ borderRadius: '18px' }}>
                 <img
-                  src="/Untitled-2.png"
+                  src="/Untitled-2.webp"
                   alt="Loose Sugar — exposed to dust and pollution"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -479,7 +479,7 @@ export default function About() {
               <div className="relative w-full max-w-[140px] aspect-square flex items-center justify-center animate-float-medium">
                 <div className="absolute inset-0 bg-gradient-to-br from-jaggery-light via-cream to-teal-light blur-2xl opacity-70" aria-hidden="true" />
                 <img
-                  src="/vs.png"
+                  src="/vs.webp"
                   alt="Versus — Loose Sugar vs Amrut Sugar"
                   className="relative w-full h-full object-contain drop-shadow-lg"
                   loading="lazy"
@@ -512,7 +512,7 @@ export default function About() {
 
               <div className="aspect-[4/3] overflow-hidden bg-teal-light/50 ring-1 ring-teal-deep/10 shine-wrap p-2" style={{ borderRadius: '18px' }}>
                 <img
-                  src="/A sugar.png"
+                  src="/A sugar.webp"
                   alt="Amrut Sugar — hygienically sealed and safe"
                   className="w-full h-full object-contain transition-transform duration-700 ease-cinematic hover:scale-[1.04]"
                   loading="lazy"
@@ -548,7 +548,7 @@ export default function About() {
           className="absolute inset-0 -z-10 opacity-[0.06] mix-blend-multiply"
           aria-hidden="true"
           style={{
-            backgroundImage: `url(/bg1.jpg)`,
+            backgroundImage: `url(/bg1.webp)`,
             backgroundSize: '440px 440px',
             backgroundRepeat: 'repeat',
           }}
@@ -577,7 +577,7 @@ export default function About() {
               <div className="flex items-center gap-4 pt-2">
                 <div className="inline-flex items-center justify-center p-3 bg-white/80 ring-1 ring-jaggery/15 animate-float-medium" style={{ borderRadius: '18px' }}>
                   <img
-                    src="/Sanjivani Group 2(1).png"
+                    src="/Sanjivani Group 2(1).webp"
                     alt="Sanjivani Group"
                     className="h-16 sm:h-20 w-auto object-contain"
                     loading="lazy"

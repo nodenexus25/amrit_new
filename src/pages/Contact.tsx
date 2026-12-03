@@ -213,7 +213,7 @@ export default function Contact() {
         aria-labelledby="contact-hero-heading"
       >
         <img
-          src="/bg1.jpg"
+          src="/bg1.webp"
           alt=""
           aria-hidden="true"
           className="absolute inset-0 w-full h-full object-cover object-center opacity-[0.22] mix-blend-multiply pointer-events-none select-none"
@@ -226,7 +226,7 @@ export default function Contact() {
           className="absolute inset-0 -z-20 pointer-events-none opacity-[0.50] mix-blend-multiply"
           aria-hidden="true"
           style={{
-            backgroundImage: 'url(/bg.png)',
+            backgroundImage: 'url(/bg.webp)',
             backgroundSize: '420px 420px',
             backgroundPosition: '0 0',
             backgroundRepeat: 'repeat',
@@ -566,7 +566,7 @@ export default function Contact() {
                   <p className="text-[11px] font-bold tracking-[0.18em] uppercase text-gold">
                     Sahakar Maharishi Mill
                   </p>
-                  <p className="text-sm font-extrabold tracking-tight text-ink truncate">
+                  <p className="text-sm font-extrabold tracking-tight text-ink">
                     Kopargaon · Ahmednagar · Maharashtra 423 601
                   </p>
                 </div>

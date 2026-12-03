@@ -61,7 +61,7 @@ export function Header() {
                 aria-label="Amrut Sugar — Home"
               >
                 <img
-                  src="/amrut sugar.png"
+                  src="/amrut sugar.webp"
                   alt="Amrut Sugar"
                   className="h-[48px] sm:h-[62px] lg:h-[70px] w-auto object-contain transition-transform duration-600 ease-cinematic group-hover:scale-[1.04]"
                   loading="eager"
@@ -117,7 +117,7 @@ export function Header() {
                     : 'bg-cream/10 ring-1 ring-cream/20 group-hover:ring-gold-light/45'
                 }`}>
                   <img
-                    src="/Sanjivani Group 2(1).png"
+                    src="/Sanjivani Group 2(1).webp"
                     alt="Sanjivani Group"
                     className="h-8 sm:h-9 w-auto object-contain"
                     loading="eager"
@@ -200,7 +200,7 @@ export function Header() {
               >
                 <div className="flex items-center justify-center p-2 bg-white/70 ring-1 ring-gold/20 rounded-xl">
                   <img
-                    src="/Sanjivani Group 2(1).png"
+                    src="/Sanjivani Group 2(1).webp"
                     alt="Sanjivani Group"
                     className="h-9 w-auto object-contain"
                   />

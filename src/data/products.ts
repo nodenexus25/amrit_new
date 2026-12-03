@@ -34,7 +34,7 @@ export const categories: CategoryInfo[] = [
     description: 'Crystal sugar, Gold Sulphurless, and Super Fine caster sugar.',
     tint: 'bg-teal-light',
     accent: 'text-teal-deep',
-    image: '/A sugar.png',
+    image: '/A sugar.webp',
     href: '/products?category=sugar',
   },
   {
@@ -43,7 +43,7 @@ export const categories: CategoryInfo[] = [
     description: 'Traditional gud lumps (500/900gm), gud cubes 500gm, and soft Brown Sugar.',
     tint: 'bg-jaggery-light',
     accent: 'text-jaggery',
-    image: '/A gud.png',
+    image: '/A gud.webp',
     href: '/products?category=jaggery',
   },
   {
@@ -52,7 +52,7 @@ export const categories: CategoryInfo[] = [
     description: 'Chana, Toor, Moong dal — 500gm packs from select farms.',
     tint: 'bg-jaggery-light',
     accent: 'text-jaggery',
-    image: '/A pulses.png',
+    image: '/A pulses.webp',
     href: '/products?category=pulses',
   },
   {
@@ -87,7 +87,7 @@ export const products: Product[] = [
       { id: 'qd', label: 'Quick Dissolve', icon: 'zap' },
       { id: 'nat', label: '100% Natural', icon: 'leaf' },
     ],
-    image: '/sugar 1 kg.png',
+    image: '/sugar 1 kg.webp',
   },
   {
     id: 'amrut-sugar-2kg',
@@ -101,7 +101,7 @@ export const products: Product[] = [
       { id: 'sf', label: 'Sulphur-Free', icon: 'sparkles' },
       { id: 'qd', label: 'Premium Grade', icon: 'heart' },
     ],
-    image: '/sugar 2 kg.png',
+    image: '/sugar 2 kg.webp',
   },
   {
     id: 'amrut-sugar-5kg',
@@ -115,7 +115,7 @@ export const products: Product[] = [
       { id: 'dr', label: 'Double Refined', icon: 'sparkles' },
       { id: 'bp', label: 'Bulk Value', icon: 'seedling' },
     ],
-    image: '/sugar 5 kg.png',
+    image: '/sugar 5 kg.webp',
   },
   {
     id: 'amrut-sugar-family',
@@ -129,7 +129,7 @@ export const products: Product[] = [
       { id: 'cry', label: 'Crystal Clear', icon: 'droplet' },
       { id: 'tru', label: '64 Years Trusted', icon: 'heart' },
     ],
-    image: '/b sugar.png',
+    image: '/b sugar.webp',
   },
   {
     id: 'amrut-sugar-lifestyle',
@@ -143,7 +143,7 @@ export const products: Product[] = [
       { id: 'slo', label: 'Slow Crystallised', icon: 'flame' },
       { id: 'nat', label: '100% Pure', icon: 'shield' },
     ],
-    image: '/Product.png',
+    image: '/Product.webp',
   },
   {
     id: 'amrut-sugar-premium',
@@ -157,7 +157,7 @@ export const products: Product[] = [
       { id: 're', label: 'Sealable Pouch', icon: 'zap' },
       { id: 'lo', label: 'Longer Shelf-Life', icon: 'shield' },
     ],
-    image: '/Amrut Packet Sugar .png',
+    image: '/Amrut Packet Sugar .webp',
   },
   {
     id: 'amrut-sugar-solo',
@@ -171,7 +171,7 @@ export const products: Product[] = [
       { id: 'pu', label: 'Pure Crystals', icon: 'droplet' },
       { id: 'hy', label: 'Hygienic', icon: 'shield' },
     ],
-    image: '/SOLO AMRUT.png',
+    image: '/SOLO AMRUT.webp',
   },
   {
     id: 'amrut-gold-sugar-1kg',
@@ -185,7 +185,7 @@ export const products: Product[] = [
       { id: 'pr', label: 'Premium Grade', icon: 'sparkles' },
       { id: 'nt', label: 'Natural Taste', icon: 'leaf' },
     ],
-    image: '/sugar 1 kg.png',
+    image: '/sugar 1 kg.webp',
   },
   {
     id: 'amrut-gold-sugar-2kg',
@@ -199,7 +199,7 @@ export const products: Product[] = [
       { id: 'hp', label: 'Hygienically Packed', icon: 'heart' },
       { id: 'uni', label: 'Uniform Grains', icon: 'sparkles' },
     ],
-    image: '/sugar 2 kg.png',
+    image: '/sugar 2 kg.webp',
   },
   {
     id: 'amrut-gold-sugar-5kg',
@@ -213,7 +213,7 @@ export const products: Product[] = [
       { id: 'ns', label: 'Zero Sulphur', icon: 'shield' },
       { id: 'tr', label: 'Trusted Purity', icon: 'heart' },
     ],
-    image: '/sugar 5 kg.png',
+    image: '/sugar 5 kg.webp',
   },
   {
     id: 'amrut-gold-sugar-family',
@@ -227,7 +227,7 @@ export const products: Product[] = [
       { id: 'pr', label: 'Premium Quality', icon: 'sparkles' },
       { id: 'gd', label: 'Gold Standard', icon: 'sun' },
     ],
-    image: '/b sugar.png',
+    image: '/b sugar.webp',
   },
   {
     id: 'amrut-superfine-sugar-1kg',
@@ -241,7 +241,7 @@ export const products: Product[] = [
       { id: 'bk', label: 'Baker Grade', icon: 'sparkles' },
       { id: 'fg', label: 'Fine Uniform Grains', icon: 'droplet' },
     ],
-    image: '/sugar 1 kg.png',
+    image: '/sugar 1 kg.webp',
   },
   {
     id: 'amrut-superfine-sugar-2kg',
@@ -255,7 +255,7 @@ export const products: Product[] = [
       { id: 'qd', label: 'Quick Dissolve', icon: 'zap' },
       { id: 'hp', label: 'Hygienically Sealed', icon: 'shield' },
     ],
-    image: '/sugar 2 kg.png',
+    image: '/sugar 2 kg.webp',
   },
   {
     id: 'amrut-superfine-sugar-5kg',
@@ -269,7 +269,7 @@ export const products: Product[] = [
       { id: 'cn', label: 'Commercial Grade', icon: 'sparkles' },
       { id: 'cons', label: 'Consistent Grain', icon: 'droplet' },
     ],
-    image: '/sugar 5 kg.png',
+    image: '/sugar 5 kg.webp',
   },
   {
     id: 'amrut-superfine-family',
@@ -283,7 +283,7 @@ export const products: Product[] = [
       { id: 'bk', label: 'Baker Approved', icon: 'sparkles' },
       { id: 'fg', label: 'Super Fine Grains', icon: 'droplet' },
     ],
-    image: '/Amrut Packet Sugar .png',
+    image: '/Amrut Packet Sugar .webp',
   },
 
   // ===== JAGGERY =====
@@ -299,7 +299,7 @@ export const products: Product[] = [
       { id: 'na', label: '100% Natural', icon: 'leaf' },
       { id: 'mi', label: 'Mineral Rich', icon: 'heart' },
     ],
-    image: '/gud.png',
+    image: '/gud.webp',
   },
   {
     id: 'amrut-gud-dark-950gm',
@@ -313,7 +313,7 @@ export const products: Product[] = [
       { id: 'sb', label: 'Slow Boiled', icon: 'flame' },
       { id: 'na', label: '100% Natural', icon: 'leaf' },
     ],
-    image: '/950.png',
+    image: '/950.webp',
   },
   {
     id: 'amrut-gud-450gm',
@@ -327,7 +327,7 @@ export const products: Product[] = [
       { id: 'cf', label: 'Chemical Free', icon: 'shield' },
       { id: 'na', label: '100% Natural', icon: 'leaf' },
     ],
-    image: '/450.png',
+    image: '/450.webp',
   },
   {
     id: 'amrut-gud-combo',
@@ -341,7 +341,7 @@ export const products: Product[] = [
       { id: 'cf', label: 'Chemical Free', icon: 'shield' },
       { id: 'na', label: '100% Natural', icon: 'leaf' },
     ],
-    image: '/two guds.jpg',
+    image: '/two guds.webp',
   },
   {
     id: 'amrut-gud-lifestyle-orange',
@@ -355,7 +355,7 @@ export const products: Product[] = [
       { id: 'na', label: '100% Natural', icon: 'leaf' },
       { id: 'sw', label: 'Sweet & Rich', icon: 'heart' },
     ],
-    image: '/gud product1.png',
+    image: '/gud product1.webp',
   },
   {
     id: 'amrut-gud-lifestyle-dark',
@@ -369,7 +369,7 @@ export const products: Product[] = [
       { id: 'cf', label: 'No Chemicals', icon: 'shield' },
       { id: 'mi', label: 'Mineral Rich', icon: 'seedling' },
     ],
-    image: '/gud product2.png',
+    image: '/gud product2.webp',
   },
   {
     id: 'amrut-gud-lump-500gm',
@@ -383,7 +383,7 @@ export const products: Product[] = [
       { id: 'na', label: '100% Natural', icon: 'leaf' },
       { id: 'ps', label: 'Perfect Size', icon: 'zap' },
     ],
-    image: '/gud.png',
+    image: '/gud.webp',
   },
   {
     id: 'amrut-gud-lump-900gm',
@@ -397,7 +397,7 @@ export const products: Product[] = [
       { id: 'fm', label: 'Family Pack', icon: 'heart' },
       { id: 'na', label: '100% Pure Gud', icon: 'leaf' },
     ],
-    image: '/950.png',
+    image: '/950.webp',
   },
   {
     id: 'amrut-jaggery-cubes',
@@ -411,7 +411,7 @@ export const products: Product[] = [
       { id: 'ib', label: 'Immunity Booster', icon: 'heart' },
       { id: 'ej', label: 'Easy Jar Pack', icon: 'zap' },
     ],
-    image: '/MYC(3).png',
+    image: '/MYC(3).webp',
   },
   {
     id: 'amrut-brown-sugar-1kg',
@@ -425,7 +425,7 @@ export const products: Product[] = [
       { id: 'mo', label: 'Moist & Soft', icon: 'droplet' },
       { id: 'bm', label: 'Baker\u2019s Must', icon: 'sparkles' },
     ],
-    image: '/sugar 1 kg.png',
+    image: '/sugar 1 kg.webp',
   },
 
   // ===== PULSES (new) =====
@@ -441,7 +441,7 @@ export const products: Product[] = [
       { id: 'nc', label: 'No Artificial Colours', icon: 'sparkles' },
       { id: 'np', label: 'No Preservatives', icon: 'shield' },
     ],
-    image: '/toor dal.png',
+    image: '/toor dal.webp',
   },
   {
     id: 'amrut-chana-dal',
@@ -455,7 +455,7 @@ export const products: Product[] = [
       { id: 'nc', label: 'No Artificial Colours', icon: 'sparkles' },
       { id: 'np', label: 'No Preservatives', icon: 'shield' },
     ],
-    image: '/CHANA.png',
+    image: '/CHANA.webp',
   },
   {
     id: 'amrut-moong-dal',
@@ -469,7 +469,7 @@ export const products: Product[] = [
       { id: 'hp', label: 'High Protein', icon: 'seedling' },
       { id: 'fs', label: 'Farm Sourced', icon: 'leaf' },
     ],
-    image: '/MOONG.png',
+    image: '/MOONG.webp',
   },
   {
     id: 'amrut-urad-dal',
@@ -483,7 +483,7 @@ export const products: Product[] = [
       { id: 'sm', label: 'Smooth Grinding', icon: 'zap' },
       { id: 'sf', label: 'Select Farms', icon: 'leaf' },
     ],
-    image: '/URAD.png',
+    image: '/URAD.webp',
   },
   {
     id: 'amrut-pulses-family',
@@ -497,7 +497,7 @@ export const products: Product[] = [
       { id: 'nc', label: 'No Artificial Colours', icon: 'sparkles' },
       { id: 'fs', label: 'From Select Farms', icon: 'leaf' },
     ],
-    image: '/A pulses.png',
+    image: '/A pulses.webp',
   },
 
   // ===== GHEE =====
